@@ -46835,5 +46835,12 @@
     "author": "Ryan",
     "description": "Synchronize tasks in Canvas text nodes with the Tasks plugin. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "heixizhu/canvas-to-tasks"
+  },
+  {
+    "id": "agentwiki-sync",
+    "name": "AgentWiki Sync",
+    "author": "NeoMei",
+    "description": "Synchronize Obsidian vaults with AgentWiki spaces.",
+    "repo": "NeoMei/agentwiki-sync"
   }
 ]
